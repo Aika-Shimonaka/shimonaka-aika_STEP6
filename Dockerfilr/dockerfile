@@ -1,0 +1,3 @@
+FROM php:8.2.31-apache
+COPY contact.php confirm.php send.php STEP6.html style.css style.js /var/www/html/
+EXPOSE 80
