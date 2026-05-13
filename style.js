@@ -33,7 +33,7 @@
             var el = form.elements.namedItem(key);
             if (!el || typeof el.value !== "string") continue;
             if (el.value.trim() === "") {
-                alert("未入力の項目があります。すべての項目を入力してください。");
+                alert("必須項目が未入力です。入力内容をご確認ください。");
                 if (typeof el.focus === "function") el.focus();
                 return;
             }
